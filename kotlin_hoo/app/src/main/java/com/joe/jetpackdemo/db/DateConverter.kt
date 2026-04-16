@@ -1,0 +1,19 @@
+package com.joe.jetpackdemo.db
+
+import androidx.room.TypeConverter
+import java.util.*
+
+/**
+ * Date类型转换器
+ */
+class DateConverter {
+    @TypeConverter
+    fun fromTimestamp(value: Long?): Date? {
+        return if (value == null) null else Date(value)
+    }
+
+    @TypeConverter
+    fun dateToTimestamp(date: Date?): Long? {
+        return date?.time
+    }
+}
