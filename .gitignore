@@ -1,3 +1,4 @@
+/.gradle
 /kotlin_hoo/*.iml
 /kotlin_hoo/.gradle
 /kotlin_hoolocal.properties
